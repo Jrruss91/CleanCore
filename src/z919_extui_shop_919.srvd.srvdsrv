@@ -1,0 +1,5 @@
+@AbapCatalog.extensibility.extensible: true
+@ObjectModel.leadingEntity.name: 'Z919_EXTC_ShopTP_919'
+define service Z919_EXTUI_Shop_919 {
+  expose Z919_EXTC_SHOPTP_919 as Shop;
+}
